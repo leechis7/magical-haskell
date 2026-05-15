@@ -1,0 +1,19 @@
+cabal-version:      3.0
+name:               magical-haskell
+version:            0.1.0.0
+license:            MIT
+build-type:         Simple
+
+library
+    exposed-modules:  Lib
+    build-depends:    base ^>=4.18.0.0
+    hs-source-dirs:   src
+    default-language: Haskell2010
+
+executable magical-haskell
+    main-is:          Main.hs
+    build-depends:
+        base ^>=4.18.0.0,
+        magical-haskell
+    hs-source-dirs:   app
+    default-language: Haskell2010

@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "haskell",
+      "request": "launch",
+      "name": "Debug: magical-haskell",
+      "workspace": "${ZED_WORKTREE_ROOT}",
+      "startup": "${ZED_WORKTREE_ROOT}/app/Main.hs",
+      "startupFunc": "main",
+      "ghciCmd": "cabal repl exe:magical-haskell",
+      "stopOnEntry": false
+    }
+  ]
+}

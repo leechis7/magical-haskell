@@ -1,0 +1,27 @@
+[
+  {
+    "label": "Cabal: Build",
+    "command": "cabal build",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Cabal: Run",
+    "command": "cabal run",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Cabal: Test",
+    "command": "cabal test",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Cabal: REPL",
+    "command": "cabal repl",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Cabal: Clean",
+    "command": "cabal clean",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  }
+]
